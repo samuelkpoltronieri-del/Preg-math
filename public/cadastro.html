@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro 💾</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Preg</h1>
+        <div class="alignMath">
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+            <h1>Math</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <main class="card-cadastro">
+
+            <section class="painel-esquerdo">
+                <h2>Olá, seja<br>bem vindo!</h2>
+                <a href="./index.html" class="link-login">Entre na sua conta</a>
+
+                <div class="botoes-perfil">
+                    <button type="button" class="btn-perfil">Professor</button>
+                    <button type="button" class="btn-perfil">Aluno</button>
+                </div>
+            </section>
+
+            <section class="painel-direito">
+                <h2>Crie sua conta!</h2>
+
+                <form id="form-cadastro">
+                    <div class="grupo-input">
+                        <span class="icone-input">👤</span>
+                        <input type="text" id="reg-username" placeholder="Nome" required>
+                    </div>
+                    <div class="grupo-input">
+                        <span class="icone-input">🔒</span>
+                        <input type="password" id="reg-password" placeholder="Senha" required>
+                    </div>
+                    <button type="submit" class="btn-cadastro">Fazer cadastro</button>
+                </form>
+
+                <script src="./assets/cadastro.js"></script>
+            </section>
+
+        </main>
+    </div>
+    <footer>
+        <p>&copy; 2026 SESI Vinhedo - CE 242. Todos os direitos reservados.</p>
+        <p>Desenvolvido por alunos da Instituição SESI Vinhedo-Ce242.</p>
+    </footer>
+</body>

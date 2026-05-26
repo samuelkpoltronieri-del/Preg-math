@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preg Math</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&display=swap&quot; rel="stylesheet" />
+  <link rel="stylesheet" href="assets/home.css" />
+  <!-- ═══ HEADER ══════════ -->
+  <header>
+    <div class="header-inner">
+      <!-- Logo -->
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer">
+        <span>Preg</span>
+        <span class="baixo">Math</span>
+      </div>
+
+      <!-- Nav -->
+      <nav>
+        <!-- Simulado -->
+        <div class="nav-item">
+          <button class="nav-btn" onclick="showPage('simulado')">SIMULADO</button>
+        </div>
+
+        <!-- ENEM dropdown -->
+        <div class="nav-item" id="nav-enem">
+          <button class="nav-btn" onclick="toggleDropdown('dd-enem')">ENEM <span class="caret">▾</span></button>
+          <div class="dropdown" id="dd-enem">
+            <a href="#">Regra de três</a>
+            <a href="#">Porcentagem</a>
+            <a href="#">Razão e proporção</a>
+            <a href="#">Fração</a>
+          </div>
+        </div>
+
+        <!-- PUC dropdown -->
+        <div class="nav-item" id="nav-puc">
+          <button class="nav-btn" onclick="toggleDropdown('dd-puc')">PUC <span class="caret">▾</span></button>
+          <div class="dropdown" id="dd-puc">
+            <a href="#">Regra de três</a>
+            <a href="#">Porcentagem</a>
+            <a href="#">Razão e proporção</a>
+            <a href="#">Fração</a>
+          </div>
+        </div>
+
+        <!-- FUVEST dropdown -->
+        <div class="nav-item" id="nav-fuvest">
+          <button class="nav-btn" onclick="toggleDropdown('dd-fuvest')">FUVEST <span class="caret">▾</span></button>
+          <div class="dropdown" id="dd-fuvest">
+            <a href="#">Regra de três</a>
+            <a href="#">Porcentagem</a>
+            <a href="#">Razão e proporção</a>
+            <a href="#">Fração</a>
+          </div>
+        </div>
+
+        <!-- Video-aulas -->
+        <div class="nav-item">
+          <button class="nav-btn">VIDEO-AULAS</button>
+        </div>
+      </nav>
+
+      <!-- Right side -->
+      <div class="header-right">
+        <input class="search-input" type="text" placeholder="Busque 🔍" />
+        <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Alternar tema"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ HOME PAGE ════════ -->
+  <div class="page active" id="page-home">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h2>Nosso Grupo de Alunos do SESI</h2>
+          <p>
+            Somos uma turma de estudantes apaixonados por matemática da Instituição SESI Vinhedo - CE 242.
+            Nosso projeto <strong>Preg Math</strong> nasceu da vontade de tornar os conteúdos de Matemática
+            mais acessíveis, divertidos e eficientes para os vestibulares. Aqui você encontra simulados,
+            videoaulas e materiais de apoio criados por alunos para alunos.
+            Juntos, acreditamos que o aprendizado colaborativo é a melhor forma de crescer.
+            Bora estudar?
+          </p>
+        </div>
+        <div class="hero-img">
+          🦥📚
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards -->
+    <section class="cards-section">
+      <div class="cards-grid">
+
+        <div class="card">
+          <h3> Álgebra</h3>
+          <p>
+            Explore equações do 1.º e 2.º grau, sistemas lineares, polinômios e progressões.
+            A Álgebra é a base para resolver problemas numéricos no ENEM, FUVEST e demais
+            vestibulares. Pratique com exercícios resolvidos e aprenda os atalhos que mais caem.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3> Geometria</h3>
+          <p>
+            Figuras planas, sólidos geométricos, trigonometria e geometria analítica em um só lugar.
+            Descubra como calcular áreas, perímetros e volumes com rapidez, usando técnicas
+            testadas pelos nossos alunos em simulados reais do ENEM e PUC.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3> Estatística</h3>
+          <p>
+            Média, mediana, moda, desvio padrão e probabilidade. Os conceitos de Estatística
+            aparecem com frequência crescente nos vestibulares modernos. Aprenda a interpretar
+            gráficos e tabelas de forma eficiente e ganhe pontos valiosos na prova.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3> Aritmética</h3>
+          <p>
+            Frações, porcentagem, razão e proporção, regra de três simples e composta.
+            A Aritmética é presença garantida em todas as provas. Domine esses tópicos
+            fundamentais com exercícios graduais e dicas práticas da nossa equipe.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+
+  <!-- ═══ FOOTER ═══════════ -->
+  <footer>
+    © 2026 SESI Vinhedo - CE 242. Todos os direitos reservados.<br>
+    Desenvolvido por alunos da Instituição <strong>SESI Vinhedo-Ce242</strong>.
+  </footer>
